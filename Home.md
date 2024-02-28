@@ -7,4 +7,5 @@ The following systems are supported:
 * Commodore 64
 
 [Building](https://github.com/TheGoodDoktor/8BitAnalysers/wiki/Building)\
-[Configuring](https://github.com/TheGoodDoktor/8BitAnalysers/wiki/Configuring)
+[Configuring](https://github.com/TheGoodDoktor/8BitAnalysers/wiki/Configuring)\
+[Running](https://github.com/TheGoodDoktor/8BitAnalysers/wiki/Running)
