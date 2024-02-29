@@ -24,6 +24,17 @@ Reads a word (16 bits) from memory and returns the value
 **GetMemPtr(address)**\
 Returns a pointer to an address in memory. This can be used for subsequent API calls that operate on memory
 
+### Code Analysis
+**SetDataItemComment(address, comment text)**\
+Set the comment text for a data item\
+Example: `SetDataItemComment(0x1234,"Player Sprite 1")`
+
+**SetDataItemDisplayType(address, display_type)**\
+Set the display type for a data item value\
+Example: `SetDataItemDisplayType(0x1234,EDataItemDisplayType.Pointer)`
+
+### UI
+### Graphics
 ## ZX Spectrum API
 
 ## Amstrad CPC API
