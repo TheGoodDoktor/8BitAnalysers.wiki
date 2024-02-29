@@ -1,8 +1,16 @@
 The analysers can be scripted using the [Lua programming language](www.lua.org)
 # Configuring
+## Global Config
+In the global config file you can configure Lua's base behaviour.\
+To enable Lua scripting: `"EnableLua" : true` \
+To specify the Lua files that should always be loaded (for all games):
+`"LuaBaseFiles": ["Lua/LuaBase.lua","Lua/ViewerBase.lua"]`
+## Game Config
+Individual games can also customise their Lua functionality.\
+To specify game specific Lua files:`"LuaSourceFiles": ["ViewerScript.lua","MapViewer.lua" ]`
 
 # Lua API
-The analysers expose an API that can be used to add additional functionality
+The analysers expose an API that can be used to add additional functionality:
 
 ## Core API
 
