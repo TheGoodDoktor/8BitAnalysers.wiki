@@ -1,5 +1,8 @@
-# Lua API
+The analysers can be scripted using the [Lua programming language](www.lua.org)
+# Configuring
 
+# Lua API
+The analysers expose an API that can be used to add additional functionality
 
 ## Core API
 
